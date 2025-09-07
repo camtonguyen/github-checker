@@ -1,0 +1,55 @@
+export const techPatterns = {
+  React: /react/,
+  'Vue.js': /vue/,
+  Angular: /angular/,
+  'Node.js': /node|express/,
+  Django: /django/,
+  Flask: /flask/,
+  Spring: /spring/,
+  Docker: /docker/,
+  Kubernetes: /kubernetes|k8s/,
+  MongoDB: /mongo/,
+  PostgreSQL: /postgres/,
+  MySQL: /mysql/,
+  Redis: /redis/,
+  TensorFlow: /tensorflow/,
+  PyTorch: /pytorch/,
+  'Next.js': /next/,
+  'Nuxt.js': /nuxt/,
+  Gatsby: /gatsby/,
+  Svelte: /svelte/,
+  FastAPI: /fastapi/,
+  GraphQL: /graphql/,
+  TypeScript: /typescript/,
+  Tailwind: /tailwind/,
+  Bootstrap: /bootstrap/,
+  AWS: /aws/,
+  Firebase: /firebase/,
+  Vercel: /vercel/,
+} as const;
+
+export const techColors = {
+  JavaScript: '#f1e05a',
+  TypeScript: '#2b7489',
+  Python: '#3572A5',
+  Java: '#b07219',
+  'C++': '#f34b7d',
+  C: '#555555',
+  'C#': '#239120',
+  PHP: '#4F5D95',
+  Ruby: '#701516',
+  Go: '#00ADD8',
+  Rust: '#dea584',
+  Swift: '#fa7343',
+  Kotlin: '#F18E33',
+  Dart: '#00B4AB',
+  HTML: '#e34c26',
+  CSS: '#1572B6',
+  Shell: '#89e051',
+  Dockerfile: '#384d54',
+} as const;
+
+// Sanitize username input
+export const sanitizeUsername = (username: string) => {
+  return username.trim().replace(/[^a-zA-Z0-9-]/g, '');
+};
